@@ -1,0 +1,283 @@
+{
+  "name": "Brain Puzzle 2",
+  "domain": "brainpuzzle2.com",
+  "slug": "brainpuzzle2",
+  "genre": "Logic Puzzle",
+  "iframeUrl": "/game/index.html",
+  "embedUrl": "https://html5.gamemonetize.co/5sqxxqbes7qoh1kqdn2d5bvzvtw0ewjr/",
+  "embedSource": "GameMonetize - Brain Master IQ Challenge 2",
+  "seo": {
+    "title": "Brain Puzzle 2 Online - Free Browser Game",
+    "description": "Play Brain Puzzle 2 online in your browser with no download from this site. Read simple tips, open the local play page, and enjoy a quick session.",
+    "keywords": [
+      "Brain Puzzle 2",
+      "Brain Puzzle 2 online",
+      "Brain Puzzle 2 free",
+      "logic puzzle",
+      "browser game",
+      "free online game"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Play Brain Puzzle 2 Online",
+    "heroSubtitle": "Open Brain Puzzle 2 in your browser and start from a local game page.",
+    "lede": "Brain Puzzle 2 is a quick browser puzzle game about noticing patterns, trying smart moves, and solving short logic challenges one screen at a time.",
+    "stats": [
+      {
+        "value": "Quick",
+        "label": "Browser Play"
+      },
+      {
+        "value": "Simple",
+        "label": "Controls"
+      },
+      {
+        "value": "0",
+        "label": "Downloads Needed"
+      },
+      {
+        "value": "Free",
+        "label": "Game Access"
+      }
+    ],
+    "about": {
+      "kicker": "What is Brain Puzzle 2?",
+      "headline": "A simple browser game built for short, focused sessions.",
+      "paragraph1": "Brain Puzzle 2 is a quick browser puzzle game about noticing patterns, trying smart moves, and solving short logic challenges one screen at a time.",
+      "paragraph2": "Each stage gives you a compact puzzle scene or task. Read the goal, use mouse or touch input, and test the move that best fits the clues on screen."
+    },
+    "howToPlay": {
+      "headline": "How to play Brain Puzzle 2",
+      "subheading": "Start with the basics, then improve through cleaner choices."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Load the local play page and wait for the embedded game to appear."
+      },
+      {
+        "icon": "eye",
+        "title": "Read the Screen",
+        "desc": "Check the current goal, available tools, and any clues before acting."
+      },
+      {
+        "icon": "zap",
+        "title": "Make a Move",
+        "desc": "Use mouse or touch controls to interact with the game area."
+      },
+      {
+        "icon": "refresh",
+        "title": "Adjust and Retry",
+        "desc": "If a choice does not work, use the next attempt to refine your approach."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Keep Playing",
+        "desc": "Build confidence as each round teaches a small new habit."
+      }
+    ],
+    "categories": [
+      {
+        "name": "Logic Tests",
+        "icon": "star",
+        "color": "#10b981",
+        "bg": "#d1fae5",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Visual Clues",
+        "icon": "eye",
+        "color": "#3b82f6",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Creative Thinking",
+        "icon": "puzzle",
+        "color": "#f59e0b",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Fast Retries",
+        "icon": "target",
+        "color": "#8b5cf6",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Puzzle Focus",
+        "icon": "check-circle",
+        "color": "#ef4444",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant Browser Play",
+        "desc": "Start from the play page without downloading an app from this site."
+      },
+      {
+        "icon": "device",
+        "title": "Mouse and Touch Controls",
+        "desc": "The embedded game supports modern desktop and mobile browsers."
+      },
+      {
+        "icon": "target",
+        "title": "Clear Main Loop",
+        "desc": "Each session focuses on a simple action pattern that is easy to learn."
+      },
+      {
+        "icon": "refresh",
+        "title": "Short Retry-Friendly Rounds",
+        "desc": "Quick restarts make it easier to learn without pressure."
+      },
+      {
+        "icon": "image",
+        "title": "Readable Game Page",
+        "desc": "The page explains the game in plain language before you play."
+      },
+      {
+        "icon": "shield",
+        "title": "General Audience Copy",
+        "desc": "The copy avoids reward claims, gambling language, and misleading ownership claims."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Brain Puzzle 2?",
+        "a": "Brain Puzzle 2 is a quick browser puzzle game about noticing patterns, trying smart moves, and solving short logic challenges one screen at a time."
+      },
+      {
+        "q": "Is Brain Puzzle 2 free to play?",
+        "a": "Yes, the embedded browser game can be opened from this site without a purchase prompt from the page."
+      },
+      {
+        "q": "Do I need to install anything?",
+        "a": "No. The game loads through a local browser route that embeds the external playable version."
+      },
+      {
+        "q": "What is the best first strategy?",
+        "a": "Pause before each action and look for the clue that changes the obvious answer."
+      },
+      {
+        "q": "Does it work on mobile?",
+        "a": "The embedded game is intended for modern browsers. A larger screen can make small details easier to see."
+      },
+      {
+        "q": "Is this an official app page?",
+        "a": "This is an independent browser play page with practical gameplay information."
+      }
+    ],
+    "cta": {
+      "headline": "Ready to play Brain Puzzle 2?",
+      "subtext": "Open the browser game page and start a quick session."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three simple steps to start playing",
+    "steps": [
+      {
+        "title": "Open the Game",
+        "desc": "Load the local play page and wait for the embedded game to appear."
+      },
+      {
+        "title": "Read the Screen",
+        "desc": "Check the current goal, available tools, and any clues before acting."
+      },
+      {
+        "title": "Make a Move",
+        "desc": "Use mouse or touch controls to interact with the game area."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "What is Brain Puzzle 2?",
+        "a": "Brain Puzzle 2 is a quick browser puzzle game about noticing patterns, trying smart moves, and solving short logic challenges one screen at a time."
+      },
+      {
+        "q": "Is Brain Puzzle 2 free to play?",
+        "a": "Yes, the embedded browser game can be opened from this site without a purchase prompt from the page."
+      },
+      {
+        "q": "Do I need to install anything?",
+        "a": "No. The game loads through a local browser route that embeds the external playable version."
+      },
+      {
+        "q": "What is the best first strategy?",
+        "a": "Pause before each action and look for the clue that changes the obvious answer."
+      },
+      {
+        "q": "Can I play on a phone?",
+        "a": "The embedded game supports touch input, though exact display quality depends on the external game frame."
+      },
+      {
+        "q": "Is this an official app page?",
+        "a": "This is an independent browser play page with practical gameplay information."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Brain Puzzle 2 is easiest to enjoy when you learn the main loop first and then focus on one clean choice at a time.",
+    "steps": [
+      {
+        "title": "Open the Game",
+        "desc": "Load the local play page and wait for the embedded game to appear."
+      },
+      {
+        "title": "Read the Screen",
+        "desc": "Check the current goal, available tools, and any clues before acting."
+      },
+      {
+        "title": "Make a Move",
+        "desc": "Use mouse or touch controls to interact with the game area."
+      },
+      {
+        "title": "Adjust and Retry",
+        "desc": "If a choice does not work, use the next attempt to refine your approach."
+      },
+      {
+        "title": "Keep Playing",
+        "desc": "Build confidence as each round teaches a small new habit."
+      }
+    ],
+    "mechanic": "Each stage gives you a compact puzzle scene or task. Read the goal, use mouse or touch input, and test the move that best fits the clues on screen.",
+    "difficultyProgression": "Early play is about learning the controls. Later sessions reward patience, planning, and avoiding rushed decisions.",
+    "tips": [
+      "Start slowly, solve the first few levels for understanding, then use retries to recognize the tricks faster.",
+      "Use short sessions when learning so each retry has a clear purpose.",
+      "Refresh the page if the external game frame does not load correctly.",
+      "Avoid rushing; most mistakes come from acting before reading the screen."
+    ]
+  },
+  "blog": {
+    "headline": "Brain Puzzle 2 Tips and Browser Play Guide",
+    "subheading": "Practical notes for smoother sessions.",
+    "introParagraph": "This guide keeps Brain Puzzle 2 simple: learn the controls, understand the main objective, and improve one decision at a time.",
+    "posts": [
+      {
+        "title": "How to start Brain Puzzle 2 without overthinking it",
+        "excerpt": "Focus on the first few actions, learn what changes after each move, and keep the session relaxed.",
+        "date": "2026-05-12",
+        "readTime": "3 min read"
+      },
+      {
+        "title": "Common Brain Puzzle 2 mistakes to avoid",
+        "excerpt": "Most early mistakes come from rushing. Slow down, read the screen, and make the next choice easier.",
+        "date": "2026-05-12",
+        "readTime": "4 min read"
+      },
+      {
+        "title": "Why short browser sessions work well for Brain Puzzle 2",
+        "excerpt": "A quick session is enough to learn one pattern, test one choice, or improve one habit.",
+        "date": "2026-05-12",
+        "readTime": "3 min read"
+      }
+    ]
+  }
+}
