@@ -246,13 +246,28 @@
         "desc": "Build confidence as each round teaches a small new habit."
       }
     ],
-    "mechanic": "Each stage gives you a compact puzzle scene or task. Read the goal, use mouse or touch input, and test the move that best fits the clues on screen.",
+    "mechanic": {
+      "title": "Core Mechanic",
+      "desc": "Each stage gives you a compact puzzle scene or task. Read the goal, use mouse or touch input, and test the move that best fits the clues on screen."
+    },
     "difficultyProgression": "Early play is about learning the controls. Later sessions reward patience, planning, and avoiding rushed decisions.",
     "tips": [
-      "Start slowly, solve the first few levels for understanding, then use retries to recognize the tricks faster.",
-      "Use short sessions when learning so each retry has a clear purpose.",
-      "Refresh the page if the external game frame does not load correctly.",
-      "Avoid rushing; most mistakes come from acting before reading the screen."
+      {
+        "title": "Start Slowly",
+        "desc": "Start slowly, solve the first few levels for understanding, then use retries to recognize the tricks faster."
+      },
+      {
+        "title": "Use Short Sessions",
+        "desc": "Use short sessions when learning so each retry has a clear purpose."
+      },
+      {
+        "title": "Refresh if Needed",
+        "desc": "Refresh the page if the external game frame does not load correctly."
+      },
+      {
+        "title": "Avoid Rushing",
+        "desc": "Avoid rushing; most mistakes come from acting before reading the screen."
+      }
     ]
   },
   "blog": {
@@ -261,22 +276,58 @@
     "introParagraph": "This guide keeps Brain Puzzle 2 simple: learn the controls, understand the main objective, and improve one decision at a time.",
     "posts": [
       {
+        "slug": "getting-started",
         "title": "How to start Brain Puzzle 2 without overthinking it",
         "excerpt": "Focus on the first few actions, learn what changes after each move, and keep the session relaxed.",
+        "category": "Guide",
         "date": "2026-05-12",
-        "readTime": "3 min read"
+        "readTime": "3 min read",
+        "icon": "guide",
+        "sections": [
+          {
+            "heading": "Start with the basics",
+            "paragraphs": [
+              "Brain Puzzle 2 is easiest to learn when you treat the first few moves as a quick orientation. Look at the goal, test one action, and notice what changes on the screen.",
+              "Keeping the opening simple makes each retry more useful because you can connect the result to the decision you just made."
+            ]
+          }
+        ]
       },
       {
+        "slug": "common-mistakes",
         "title": "Common Brain Puzzle 2 mistakes to avoid",
         "excerpt": "Most early mistakes come from rushing. Slow down, read the screen, and make the next choice easier.",
+        "category": "Tips",
         "date": "2026-05-12",
-        "readTime": "4 min read"
+        "readTime": "4 min read",
+        "icon": "tips",
+        "sections": [
+          {
+            "heading": "Slow down the first decision",
+            "paragraphs": [
+              "The most common mistake is tapping before the objective is clear. A short pause at the start usually prevents avoidable resets.",
+              "If a move fails, use the next attempt to change one thing instead of repeating the same action too quickly."
+            ]
+          }
+        ]
       },
       {
+        "slug": "short-browser-sessions",
         "title": "Why short browser sessions work well for Brain Puzzle 2",
         "excerpt": "A quick session is enough to learn one pattern, test one choice, or improve one habit.",
+        "category": "Play",
         "date": "2026-05-12",
-        "readTime": "3 min read"
+        "readTime": "3 min read",
+        "icon": "clock",
+        "sections": [
+          {
+            "heading": "Use quick rounds well",
+            "paragraphs": [
+              "Short sessions work well because each round gives immediate feedback. You can focus on one habit without turning the game into a long commitment.",
+              "That makes Brain Puzzle 2 easy to revisit whenever you want a quick browser puzzle."
+            ]
+          }
+        ]
       }
     ]
   }
